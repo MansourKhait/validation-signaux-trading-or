@@ -1,0 +1,5 @@
+numpy
+pandas
+scikit-learn
+# seulement pour télécharger l'historique (Windows, MetaTrader 5 installé) :
+MetaTrader5
