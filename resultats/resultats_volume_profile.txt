@@ -1,0 +1,55 @@
+M15 sur 3 ans : 71020 bougies, du 01/12/2023 au 15/12/2026
+
+  A mèche sur le POC                  141 trades  31.2% gagnants (± 8%)  -0.05 R/trade  total -7 R
+  B cassure puis retest               606 trades  32.2% gagnants (± 4%)  -0.05 R/trade  total -28 R
+  A + B ensemble                      728 trades  31.6% gagnants (± 3%)  -0.06 R/trade  total -43 R
+
+A + B ensemble, par moitié et par année :
+    1re moitié                        343 trades  28.9% gagnants (± 5%)  -0.13 R/trade  total -46 R
+    2e moitié                         385 trades  34.0% gagnants (± 5%)  +0.01 R/trade  total +3 R
+    2023                               22 trades  31.8% gagnants (± 20%)  -0.05 R/trade  total -1 R
+    2024                              221 trades  29.4% gagnants (± 6%)  -0.12 R/trade  total -27 R
+    2025                              229 trades  33.6% gagnants (± 6%)  +0.00 R/trade  total +0 R
+    2026                              256 trades  31.6% gagnants (± 6%)  -0.06 R/trade  total -16 R
+
+Par heure de Paris (à titre indicatif, beaucoup de comparaisons) :
+    Asie 0h-6h                        228 trades  32.9% gagnants (± 6%)  -0.03 R/trade  total -7 R
+    15h30-18h30                       134 trades  32.8% gagnants (± 8%)  -0.03 R/trade  total -4 R
+
+CONTRÔLE : 40 faux niveaux au hasard, 606 trades en moyenne :
+  R par trade des faux niveaux : moyenne -0.06, de -0.18 à +0.10
+  le vrai POC fait mieux que 52% d'entre eux
+
+VERDICT M15 sur 3 ans : NON DÉMONTRÉ (R par trade -0.06, marge ± 0.10, les deux moitiés positives : non, mieux que 52% des faux niveaux)
+
+Niveaux de la veille (14/12) pour le jour du 15/12 : POC 3705.5, VAH 3718.0, VAL 3667.0. Dernier cours : 3719.7.
+
+============================================================
+
+M5 (historique plus court) : 99975 bougies, du 08/07/2025 au 15/12/2026
+
+  A mèche sur le POC                   55 trades  21.8% gagnants (± 11%)  -0.35 R/trade  total -19 R
+  B cassure puis retest               569 trades  29.5% gagnants (± 4%)  -0.12 R/trade  total -68 R
+  A + B ensemble                      616 trades  28.9% gagnants (± 4%)  -0.14 R/trade  total -85 R
+
+A + B ensemble, par moitié et par année :
+    1re moitié                        324 trades  31.2% gagnants (± 5%)  -0.06 R/trade  total -21 R
+    2e moitié                         292 trades  26.4% gagnants (± 5%)  -0.22 R/trade  total -64 R
+    2025                              200 trades  32.5% gagnants (± 7%)  -0.03 R/trade  total -5 R
+    2026                              416 trades  27.2% gagnants (± 4%)  -0.19 R/trade  total -80 R
+
+Par heure de Paris (à titre indicatif, beaucoup de comparaisons) :
+    Asie 0h-6h                        207 trades  29.0% gagnants (± 6%)  -0.15 R/trade  total -30 R
+    15h30-18h30                        85 trades  36.5% gagnants (± 10%)  +0.09 R/trade  total +8 R
+
+CONTRÔLE : 40 faux niveaux au hasard, 469 trades en moyenne :
+  R par trade des faux niveaux : moyenne -0.06, de -0.18 à +0.06
+  le vrai POC fait mieux que 10% d'entre eux
+
+VERDICT M5 (historique plus court) : NON DÉMONTRÉ (R par trade -0.14, marge ± 0.11, les deux moitiés positives : non, mieux que 10% des faux niveaux)
+
+Niveaux de la veille (14/12) pour le jour du 15/12 : POC 3705.5, VAH 3718.0, VAL 3667.0. Dernier cours : 3724.6.
+
+============================================================
+
+Le tick volume de MetaTrader n'est pas le vrai volume échangé : le profil est une approximation. Avec peu de trades, un écart de la taille de la marge « ± » peut venir du seul hasard.

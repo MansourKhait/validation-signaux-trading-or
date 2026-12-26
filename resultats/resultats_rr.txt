@@ -1,0 +1,24 @@
+1681 setups rejoues.
+controle : le RR 2 rejoue redonne le meme resultat que smc_reperage dans 99.9 % des cas
+1679 setups resolus pour tous les objectifs (99.9 %)
+
+RR    gagnants  seuil   R moyen par trade   intervalle 98,3 %
+1.0     46.8 %   50.0 %   -0.064            -0.125 a -0.005
+1.5     37.3 %   40.0 %   -0.066            -0.140 a +0.004
+2.0     30.5 %   33.3 %   -0.085            -0.162 a -0.005
+3.0     23.8 %   25.0 %   -0.049            -0.149 a +0.051
+4.0     19.2 %   20.0 %   -0.038            -0.150 a +0.088
+5.0     16.2 %   16.7 %   -0.028            -0.160 a +0.105
+panier 2+3+4  ->               -0.058            -0.150 a +0.037   (par trade, 3 trades par setup)
+
+============================================================
+VERDICT : NON DEMONTRE. Aucun objectif (3, 4, panier) ne donne un resultat positif de facon fiable.
+============================================================
+
+R moyen par trade selon la periode (information) :
+          2.0    3.0    4.0
+_annee                     
+2023    0.125  0.000  0.250
+2024   -0.124 -0.052 -0.050
+2025   -0.040 -0.009 -0.002
+2026   -0.107 -0.082 -0.068

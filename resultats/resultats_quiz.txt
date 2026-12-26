@@ -1,0 +1,9 @@
+cas 1-137      juges  137 (base 29.9 %) | pris  11:  6 gagnants ( 55 %), R/cas +0.64 | refuses  126: 27.8 %, R/cas -0.17 | hasard fait aussi bien :  6.9 %
+cas 138-209    juges   72 (base 29.2 %) | pris   7:  1 gagnants ( 14 %), R/cas -0.57 | refuses   65: 30.8 %, R/cas -0.08 | hasard fait aussi bien : 92.1 %
+cas 210-332    juges  123 (base 30.9 %) | pris  11:  2 gagnants ( 18 %), R/cas -0.45 | refuses  112: 32.1 %, R/cas -0.04 | hasard fait aussi bien : 90.9 %
+
+TOUT           juges  332 (base 30.1 %) | pris  29:  9 gagnants ( 31 %), R/cas -0.07 | refuses  303: 30.0 %, R/cas -0.10 | hasard fait aussi bien : 53.0 %
+
+============================================================
+NON DEMONTRE : les cas pris ne font pas mieux que le hasard.
+============================================================
